@@ -424,3 +424,21 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+# Visual Studio 2026 new solution format
+*.slnx
+
+# Unity generated folders (RẤT QUAN TRỌNG - không push các thư mục này)
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/.utmp/
+
+# Ghi đè template VisualStudio để KHÔNG chặn file .meta và Packages của Unity!
+!**/[Aa]ssets/**/*.meta
+!**/[Pp]ackages/manifest.json
+!**/[Pp]ackages/packages-lock.json
+
